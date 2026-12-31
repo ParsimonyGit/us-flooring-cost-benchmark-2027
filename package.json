@@ -1,0 +1,26 @@
+{
+  "name": "@parsimony/us-flooring-cost-benchmark-2027",
+  "version": "1.0.0",
+  "description": "Open-source 2027 US Flooring Installation Labor & 25-Year Total Cost of Ownership (TCO) dataset across 40 major US metros comparing Waterproof Mineral-Core Hybrid Hardwood, LVP, Engineered Hardwood, Solid Oak, and Laminate.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "flooring",
+    "hardwood",
+    "lvp",
+    "construction-cost",
+    "home-improvement",
+    "2027-benchmark",
+    "us-metros",
+    "tco-calculator"
+  ],
+  "homepage": "https://bravewood.us/2027-flooring-cost-benchmark/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ParsimonyGit/us-flooring-cost-benchmark-2027.git"
+  },
+  "license": "MIT"
+}
